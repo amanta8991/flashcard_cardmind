@@ -1,0 +1,47 @@
+.page { padding: 28px 28px 60px; animation: fadeUp .35s ease both; }
+@media (max-width: 640px) { .page { padding: 18px 14px 50px; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+.title { font-family:'Sora',sans-serif; font-size:clamp(18px,3vw,22px); font-weight:800; margin-bottom:4px; }
+.sub   { font-size:14px; color:var(--text2); margin-bottom:22px; }
+
+.statsGrid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:20px; }
+@media(max-width:800px) { .statsGrid { grid-template-columns:repeat(2,1fr); } }
+
+.statCard { background:var(--white); border:1px solid var(--border); border-radius:13px; padding:15px 16px; }
+.statCard.accent { border-top:3px solid var(--blue); }
+.slabel { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--text3); margin-bottom:6px; }
+.sval   { font-family:'Sora',sans-serif; font-size:clamp(16px,2.5vw,20px); font-weight:800; }
+.ssub   { font-size:11px; color:var(--text3); margin-top:3px; }
+.strend { font-size:11px; margin-top:3px; font-weight:600; }
+.up { color:var(--green); }
+
+.twoCol { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:18px; }
+@media(max-width:700px) { .twoCol { grid-template-columns:1fr; } }
+
+.card { background:var(--white); border:1px solid var(--border); border-radius:13px; padding:18px; margin-bottom:18px; }
+.cardTitle { font-size:14px; font-weight:700; margin-bottom:14px; }
+
+.barChart { display:flex; align-items:flex-end; gap:6px; height:80px; margin-bottom:6px; }
+.barCol   { flex:1; display:flex; flex-direction:column; align-items:center; gap:4px; height:100%; justify-content:flex-end; }
+.barValue { font-size:10px; color:var(--text3); font-weight:600; }
+.barFill  { width:100%; background:var(--blue); border-radius:4px 4px 0 0; opacity:.85; }
+.barLabel { font-size:10px; color:var(--text3); font-weight:600; }
+
+.progressRow   { margin-bottom:12px; }
+.progressLabel { display:flex; justify-content:space-between; font-size:12px; font-weight:600; margin-bottom:4px; }
+.progressCount { color:var(--text3); }
+.progressTrack { height:7px; background:var(--border); border-radius:100px; overflow:hidden; }
+.progressFill  { height:100%; border-radius:100px; transition:width .5s ease; }
+
+.activityRow { display:flex; gap:4px; flex-wrap:wrap; margin-bottom:8px; }
+.actDay { width:14px; height:14px; border-radius:3px; background:var(--border); }
+@media(max-width:640px) { .actDay { width:12px; height:12px; } }
+.l1 { background:#bfdbfe; } .l2 { background:#60a5fa; } .l3 { background:var(--blue); } .l4 { background:var(--blue-dark); }
+.actLegend { display:flex; align-items:center; gap:6px; font-size:11px; color:var(--text3); }
+.actLegendDot { width:11px; height:11px; border-radius:2px; }
+
+.milestone { display:flex; align-items:center; gap:10px; padding:9px 0; }
+.milestoneIcon  { font-size:16px; }
+.milestoneLabel { flex:1; font-size:13px; font-weight:600; }
+.milestoneDate  { font-size:11px; color:var(--text3); }

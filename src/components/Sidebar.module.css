@@ -1,0 +1,192 @@
+.sidebar {
+  background: var(--white);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+}
+
+.inner {
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+}
+
+.mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 900;
+  font-size: 14px;
+  font-family: 'Sora', sans-serif;
+  flex-shrink: 0;
+}
+
+.name {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: 17px;
+  color: var(--text);
+}
+
+.sectionLabel {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+  margin: 8px 0 8px 4px;
+}
+
+.navBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text2);
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  transition: background 0.15s, color 0.15s;
+  margin-bottom: 2px;
+  font-family: inherit;
+}
+
+.navBtn:hover {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.navActive {
+  background: var(--blue);
+  color: #fff;
+}
+
+.badge {
+  margin-left: auto;
+  background: rgba(0, 0, 0, 0.08);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 100px;
+  color: inherit;
+}
+
+.navActive .badge {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}
+
+.deckBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  transition: background 0.15s;
+  margin-bottom: 2px;
+  font-family: inherit;
+}
+
+.deckBtn:hover {
+  background: var(--blue-soft);
+}
+
+.deckActive {
+  background: var(--blue-mid);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.deckName {
+  font-size: 13px;
+  font-weight: 600;
+  flex: 1;
+  color: var(--text);
+}
+
+.deckCount {
+  font-size: 11px;
+  color: var(--text3);
+}
+
+.streak {
+  margin-top: auto;
+  padding: 14px;
+  background: var(--blue-soft);
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.flame {
+  font-size: 22px;
+  margin-bottom: 4px;
+  animation: flicker 1.8s ease-in-out infinite;
+  display: block;
+}
+
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0); }
+  50%       { transform: scale(1.1) rotate(-4deg); }
+}
+
+.streakNum {
+  font-family: 'Sora', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.streakLabel {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .sidebar { display: none; }
+}
